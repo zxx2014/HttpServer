@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>登录 - 文件服务器</title>
+<link rel="stylesheet" href="/web/app.css"/>
+</head>
+<body>
+<div class="wrap login-wrap">
+  <h1 id="loginTitle">登录</h1>
+  <div id="error" class="error" role="alert"></div>
+  <form id="loginForm" method="post" action="/login">
+    <input type="hidden" name="return" id="return" value="/"/>
+    <div class="field"><label id="lbUser" for="username">用户名</label>
+      <input type="text" id="username" name="username" autocomplete="username" required/></div>
+    <div class="field"><label id="lbPass" for="password">密码</label>
+      <input type="password" id="password" name="password" autocomplete="current-password" required/></div>
+    <button type="submit" id="btnLogin">登录</button>
+  </form>
+  <div class="back"><a id="goHome" href="/">首页</a></div>
+</div>
+<script src="/web/app.js"></script>
+<script>loginInit();</script>
+</body>
+</html>

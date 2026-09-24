@@ -1,0 +1,41 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="460"
+        x:Class="HttpServer.Views.VirtualDirectoryDialog"
+        Title="{Binding Loc[AddVirtualDir]}"
+        Width="480" SizeToContent="Height"
+        WindowStartupLocation="CenterOwner"
+        CanResize="False">
+
+  <StackPanel Margin="18" Spacing="8">
+
+    <TextBlock Text="{Binding Loc[VirtualPath]}" Margin="0,4,0,0"/>
+    <TextBox Text="{Binding VirtualPath, Mode=TwoWay}"/>
+
+    <TextBlock Text="{Binding Loc[PhysicalPath]}" Margin="0,4,0,0"/>
+    <DockPanel>
+      <Button DockPanel.Dock="Right" Content="{Binding Loc[Browse]}" Click="OnBrowse" Margin="8,0,0,0"/>
+      <TextBox Text="{Binding PhysicalPath, Mode=TwoWay}"/>
+    </DockPanel>
+
+    <TextBlock Text="{Binding Loc[Auth]}" Margin="0,6,0,0"/>
+    <ComboBox ItemsSource="{Binding AuthOptions}"
+              SelectedItem="{Binding SelectedAuth, Mode=TwoWay}"
+              DisplayMemberBinding="{Binding Display}"/>
+
+    <StackPanel Orientation="Horizontal" Spacing="8" IsVisible="{Binding IsCustomAuth}">
+      <TextBlock Text="{Binding Loc[Username]}" VerticalAlignment="Center"/>
+      <TextBox Text="{Binding Username, Mode=TwoWay}" Width="150"/>
+      <TextBlock Text="{Binding Loc[Password]}" VerticalAlignment="Center"/>
+      <TextBox Text="{Binding Password, Mode=TwoWay}" Width="150"/>
+    </StackPanel>
+
+    <StackPanel Orientation="Horizontal" Spacing="8" HorizontalAlignment="Right" Margin="0,16,0,0">
+      <Button Content="{Binding Loc[Save]}" Click="OnSave" Classes="accent" MinWidth="76"/>
+      <Button Content="{Binding Loc[Cancel]}" Click="OnCancel" MinWidth="76"/>
+    </StackPanel>
+
+  </StackPanel>
+</Window>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppTitle" xml:space="preserve"><value>File Server</value></data>
+  <data name="Status" xml:space="preserve"><value>Status</value></data>
+  <data name="StatusStopped" xml:space="preserve"><value>Stopped</value></data>
+  <data name="StatusStarting" xml:space="preserve"><value>Starting…</value></data>
+  <data name="StatusRunning" xml:space="preserve"><value>Running</value></data>
+  <data name="StatusStopping" xml:space="preserve"><value>Stopping…</value></data>
+  <data name="StartServer" xml:space="preserve"><value>Start Server</value></data>
+  <data name="StopServer" xml:space="preserve"><value>Stop Server</value></data>
+  <data name="Url" xml:space="preserve"><value>URL</value></data>
+  <data name="OpenBrowser" xml:space="preserve"><value>Open in Browser</value></data>
+  <data name="CopyUrl" xml:space="preserve"><value>Copy</value></data>
+  <data name="VirtualDirectories" xml:space="preserve"><value>Virtual Directories</value></data>
+  <data name="Add" xml:space="preserve"><value>Add</value></data>
+  <data name="Edit" xml:space="preserve"><value>Edit</value></data>
+  <data name="Delete" xml:space="preserve"><value>Delete</value></data>
+  <data name="AddVirtualDir" xml:space="preserve"><value>Add Virtual Directory</value></data>
+  <data name="EditVirtualDir" xml:space="preserve"><value>Edit Virtual Directory</value></data>
+  <data name="VirtualPath" xml:space="preserve"><value>Virtual Path</value></data>
+  <data name="PhysicalPath" xml:space="preserve"><value>Physical Path</value></data>
+  <data name="Auth" xml:space="preserve"><value>Auth</value></data>
+  <data name="Enabled" xml:space="preserve"><value>Enabled</value></data>
+  <data name="Settings" xml:space="preserve"><value>Settings</value></data>
+  <data name="Port" xml:space="preserve"><value>Port (0=auto)</value></data>
+  <data name="BindMode" xml:space="preserve"><value>Bind Address</value></data>
+  <data name="BindLocalhost" xml:space="preserve"><value>Localhost only</value></data>
+  <data name="BindLan" xml:space="preserve"><value>LAN (all interfaces)</value></data>
+  <data name="Language" xml:space="preserve"><value>Language</value></data>
+  <data name="GlobalAuth" xml:space="preserve"><value>Global Auth</value></data>
+  <data name="EnableGlobalAuth" xml:space="preserve"><value>Enable global username/password</value></data>
+  <data name="Username" xml:space="preserve"><value>Username</value></data>
+  <data name="Password" xml:space="preserve"><value>Password</value></data>
+  <data name="MaxUpload" xml:space="preserve"><value>Max upload size (MB, 0=unlimited)</value></data>
+  <data name="HideDotFiles" xml:space="preserve"><value>Hide dot files/folders</value></data>
+  <data name="AllowUpload" xml:space="preserve"><value>Allow upload</value></data>
+  <data name="AllowDelete" xml:space="preserve"><value>Allow delete</value></data>
+  <data name="AllowRename" xml:space="preserve"><value>Allow rename</value></data>
+  <data name="Save" xml:space="preserve"><value>Save</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="Browse" xml:space="preserve"><value>Browse…</value></data>
+  <data name="Logs" xml:space="preserve"><value>Logs</value></data>
+  <data name="ConfirmDeleteVirtualDir" xml:space="preserve"><value>Delete this virtual directory?</value></data>
+  <data name="ServerStartFailed" xml:space="preserve"><value>Start failed</value></data>
+  <data name="AuthInherit" xml:space="preserve"><value>Inherit global</value></data>
+  <data name="AuthAnonymous" xml:space="preserve"><value>Anonymous</value></data>
+  <data name="AuthCustom" xml:space="preserve"><value>Custom account</value></data>
+  <data name="TrayShow" xml:space="preserve"><value>Show window</value></data>
+  <data name="TrayStart" xml:space="preserve"><value>Start server</value></data>
+  <data name="TrayStop" xml:space="preserve"><value>Stop server</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>Exit</value></data>
+  <data name="NeedRestart" xml:space="preserve"><value>Changes to port/bind address take effect after restarting the server.</value></data>
+  <data name="PickFolder" xml:space="preserve"><value>Select folder</value></data>
+  <data name="NotRunning" xml:space="preserve"><value>Server is not running</value></data>
+  <data name="InvalidPort" xml:space="preserve"><value>Invalid port (0-65535)</value></data>
+  <data name="InvalidUpload" xml:space="preserve"><value>Invalid upload size</value></data>
+</root>

@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="AppTitle" xml:space="preserve"><value>檔案伺服器</value></data>
+  <data name="Status" xml:space="preserve"><value>狀態</value></data>
+  <data name="StatusStopped" xml:space="preserve"><value>已停止</value></data>
+  <data name="StatusStarting" xml:space="preserve"><value>啟動中…</value></data>
+  <data name="StatusRunning" xml:space="preserve"><value>執行中</value></data>
+  <data name="StatusStopping" xml:space="preserve"><value>停止中…</value></data>
+  <data name="StartServer" xml:space="preserve"><value>啟動服務</value></data>
+  <data name="StopServer" xml:space="preserve"><value>停止服務</value></data>
+  <data name="Url" xml:space="preserve"><value>訪問位址</value></data>
+  <data name="OpenBrowser" xml:space="preserve"><value>開啟瀏覽器</value></data>
+  <data name="CopyUrl" xml:space="preserve"><value>複製</value></data>
+  <data name="VirtualDirectories" xml:space="preserve"><value>虛擬目錄</value></data>
+  <data name="Add" xml:space="preserve"><value>新增</value></data>
+  <data name="Edit" xml:space="preserve"><value>編輯</value></data>
+  <data name="Delete" xml:space="preserve"><value>刪除</value></data>
+  <data name="AddVirtualDir" xml:space="preserve"><value>新增虛擬目錄</value></data>
+  <data name="EditVirtualDir" xml:space="preserve"><value>編輯虛擬目錄</value></data>
+  <data name="VirtualPath" xml:space="preserve"><value>虛擬路徑</value></data>
+  <data name="PhysicalPath" xml:space="preserve"><value>實體路徑</value></data>
+  <data name="Auth" xml:space="preserve"><value>驗證</value></data>
+  <data name="Enabled" xml:space="preserve"><value>啟用</value></data>
+  <data name="Settings" xml:space="preserve"><value>設定</value></data>
+  <data name="Port" xml:space="preserve"><value>連接埠(0=自動)</value></data>
+  <data name="BindMode" xml:space="preserve"><value>監聽位址</value></data>
+  <data name="BindLocalhost" xml:space="preserve"><value>僅本機</value></data>
+  <data name="BindLan" xml:space="preserve"><value>區域網路(所有網卡)</value></data>
+  <data name="Language" xml:space="preserve"><value>語言</value></data>
+  <data name="GlobalAuth" xml:space="preserve"><value>全域驗證</value></data>
+  <data name="EnableGlobalAuth" xml:space="preserve"><value>啟用全域帳號密碼</value></data>
+  <data name="Username" xml:space="preserve"><value>使用者名稱</value></data>
+  <data name="Password" xml:space="preserve"><value>密碼</value></data>
+  <data name="MaxUpload" xml:space="preserve"><value>上傳大小上限(MB,0=不限)</value></data>
+  <data name="HideDotFiles" xml:space="preserve"><value>隱藏以 . 開頭的檔案/資料夾</value></data>
+  <data name="AllowUpload" xml:space="preserve"><value>允許上傳</value></data>
+  <data name="AllowDelete" xml:space="preserve"><value>允許刪除</value></data>
+  <data name="AllowRename" xml:space="preserve"><value>允許重新命名</value></data>
+  <data name="Save" xml:space="preserve"><value>儲存</value></data>
+  <data name="Cancel" xml:space="preserve"><value>取消</value></data>
+  <data name="Browse" xml:space="preserve"><value>瀏覽…</value></data>
+  <data name="Logs" xml:space="preserve"><value>日誌</value></data>
+  <data name="ConfirmDeleteVirtualDir" xml:space="preserve"><value>確定刪除此虛擬目錄?</value></data>
+  <data name="ServerStartFailed" xml:space="preserve"><value>啟動失敗</value></data>
+  <data name="AuthInherit" xml:space="preserve"><value>繼承全域</value></data>
+  <data name="AuthAnonymous" xml:space="preserve"><value>匿名</value></data>
+  <data name="AuthCustom" xml:space="preserve"><value>自訂帳號</value></data>
+  <data name="TrayShow" xml:space="preserve"><value>顯示主視窗</value></data>
+  <data name="TrayStart" xml:space="preserve"><value>啟動服務</value></data>
+  <data name="TrayStop" xml:space="preserve"><value>停止服務</value></data>
+  <data name="TrayExit" xml:space="preserve"><value>退出</value></data>
+  <data name="NeedRestart" xml:space="preserve"><value>連接埠/監聽位址修改需重啟服務後生效。</value></data>
+  <data name="PickFolder" xml:space="preserve"><value>選擇資料夾</value></data>
+  <data name="NotRunning" xml:space="preserve"><value>服務未執行</value></data>
+  <data name="InvalidPort" xml:space="preserve"><value>連接埠無效(0-65535)</value></data>
+  <data name="InvalidUpload" xml:space="preserve"><value>上傳上限無效</value></data>
+</root>

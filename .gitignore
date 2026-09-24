@@ -1,0 +1,13 @@
+bin/
+obj/
+publish/
+*.user
+.vs/
+.superpowers/
+config.json
+*.pfx
+*.pem
+*.key
+*.p12
+.claude/
+.idea/

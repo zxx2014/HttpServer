@@ -1,0 +1,61 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="500"
+        x:Class="HttpServer.Views.SettingsDialog"
+        Title="{Binding Loc[Settings]}"
+        Width="500" SizeToContent="Height"
+        WindowStartupLocation="CenterOwner"
+        CanResize="False">
+
+  <ScrollViewer>
+  <StackPanel Margin="18" Spacing="8">
+
+    <Grid ColumnDefinitions="150,*" RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto,Auto"
+          ColumnSpacing="8" RowSpacing="6">
+
+      <TextBlock Grid.Row="0" Grid.Column="0" Text="{Binding Loc[Port]}" VerticalAlignment="Center"/>
+      <TextBox Grid.Row="0" Grid.Column="1" Text="{Binding PortText, Mode=TwoWay}"/>
+
+      <TextBlock Grid.Row="1" Grid.Column="0" Text="{Binding Loc[BindMode]}" VerticalAlignment="Center"/>
+      <ComboBox Grid.Row="1" Grid.Column="1"
+                ItemsSource="{Binding BindOptions}"
+                SelectedItem="{Binding SelectedBind, Mode=TwoWay}"
+                DisplayMemberBinding="{Binding Display}"/>
+
+      <TextBlock Grid.Row="2" Grid.Column="0" Text="{Binding Loc[Language]}" VerticalAlignment="Center"/>
+      <ComboBox Grid.Row="2" Grid.Column="1"
+                ItemsSource="{Binding Languages}"
+                SelectedItem="{Binding SelectedLanguage, Mode=TwoWay}"
+                DisplayMemberBinding="{Binding Display}"/>
+
+      <TextBlock Grid.Row="3" Grid.Column="0" Text="{Binding Loc[GlobalAuth]}" FontWeight="SemiBold" VerticalAlignment="Center"/>
+      <CheckBox Grid.Row="3" Grid.Column="1" Content="{Binding Loc[EnableGlobalAuth]}" IsChecked="{Binding GlobalAuthEnabled, Mode=TwoWay}"/>
+
+      <TextBlock Grid.Row="4" Grid.Column="0" Text="{Binding Loc[Username]}" VerticalAlignment="Center" IsVisible="{Binding GlobalAuthEnabled}"/>
+      <TextBox Grid.Row="4" Grid.Column="1" Text="{Binding Username, Mode=TwoWay}" IsVisible="{Binding GlobalAuthEnabled}"/>
+
+      <TextBlock Grid.Row="5" Grid.Column="0" Text="{Binding Loc[Password]}" VerticalAlignment="Center" IsVisible="{Binding GlobalAuthEnabled}"/>
+      <TextBox Grid.Row="5" Grid.Column="1" Text="{Binding Password, Mode=TwoWay}" PasswordChar="*" IsVisible="{Binding GlobalAuthEnabled}"/>
+
+      <TextBlock Grid.Row="6" Grid.Column="0" Text="{Binding Loc[MaxUpload]}" VerticalAlignment="Center"/>
+      <TextBox Grid.Row="6" Grid.Column="1" Text="{Binding MaxUploadText, Mode=TwoWay}"/>
+
+      <CheckBox Grid.Row="7" Grid.Column="1" Content="{Binding Loc[HideDotFiles]}" IsChecked="{Binding HideDotFiles, Mode=TwoWay}"/>
+      <CheckBox Grid.Row="8" Grid.Column="1" Content="{Binding Loc[AllowUpload]}" IsChecked="{Binding AllowUpload, Mode=TwoWay}"/>
+      <CheckBox Grid.Row="9" Grid.Column="1" Content="{Binding Loc[AllowDelete]}" IsChecked="{Binding AllowDelete, Mode=TwoWay}"/>
+      <CheckBox Grid.Row="10" Grid.Column="1" Content="{Binding Loc[AllowRename]}" IsChecked="{Binding AllowRename, Mode=TwoWay}"/>
+
+    </Grid>
+
+    <TextBlock Text="{Binding ErrorText}" Foreground="#c42b2b" IsVisible="{Binding HasError}" Margin="0,4,0,0"/>
+
+    <StackPanel Orientation="Horizontal" Spacing="8" HorizontalAlignment="Right" Margin="0,14,0,0">
+      <Button Content="{Binding Loc[Save]}" Click="OnSave" Classes="accent" MinWidth="76"/>
+      <Button Content="{Binding Loc[Cancel]}" Click="OnCancel" MinWidth="76"/>
+    </StackPanel>
+
+  </StackPanel>
+  </ScrollViewer>
+</Window>

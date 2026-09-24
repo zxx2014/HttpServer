@@ -1,0 +1,87 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="860" d:DesignHeight="620"
+        x:Class="HttpServer.Views.MainWindow"
+        Title="{Binding Loc[AppTitle]}"
+        Width="860" Height="620" MinWidth="680" MinHeight="460"
+        Icon="avares://HttpServer/Assets/app.ico"
+        WindowStartupLocation="CenterScreen">
+
+  <DockPanel Margin="12">
+
+    <!-- 顶部:状态 + URL + 操作按钮 -->
+    <DockPanel DockPanel.Dock="Top" LastChildFill="False">
+      <StackPanel DockPanel.Dock="Right" Orientation="Horizontal" Spacing="6">
+        <Button Content="{Binding Loc[OpenBrowser]}" Command="{Binding OpenBrowserCommand}"
+                IsEnabled="{Binding IsRunning}" MinWidth="112" Padding="10,4"/>
+        <Button Content="{Binding Loc[Settings]}" Command="{Binding OpenSettingsCommand}" MinWidth="64" Padding="10,4"/>
+        <Button Content="{Binding Loc[StopServer]}" Command="{Binding StopServerCommand}"
+                IsEnabled="{Binding CanStop}" MinWidth="80" Padding="10,4"/>
+        <Button Content="{Binding Loc[StartServer]}" Command="{Binding StartServerCommand}"
+                IsEnabled="{Binding CanStart}" MinWidth="80" Padding="10,4" Classes="accent"/>
+      </StackPanel>
+      <StackPanel Orientation="Horizontal" Spacing="16" Margin="0,4,0,0">
+        <StackPanel Orientation="Horizontal" Spacing="6">
+          <TextBlock Text="{Binding Loc[Status]}" Foreground="#777"/>
+          <TextBlock x:Name="StatusTextBlock" Text="{Binding StatusText}" FontWeight="SemiBold"/>
+        </StackPanel>
+        <StackPanel Orientation="Horizontal" Spacing="6" IsVisible="{Binding IsRunning}">
+          <TextBlock Text="{Binding Loc[Url]}" Foreground="#777"/>
+          <TextBlock x:Name="UrlTextBlock" Text="{Binding Url}" Foreground="#0a66c2" VerticalAlignment="Center"/>
+          <Button Content="{Binding Loc[CopyUrl]}" Command="{Binding CopyUrlCommand}" Padding="8,1" FontSize="12"/>
+        </StackPanel>
+      </StackPanel>
+    </DockPanel>
+
+    <!-- 中部:虚拟目录 + 日志 -->
+    <Grid RowDefinitions="*,Auto,200">
+
+      <DockPanel Grid.Row="0" Margin="0,10,0,0">
+        <DockPanel DockPanel.Dock="Top" Margin="0,0,0,6">
+          <TextBlock Text="{Binding Loc[VirtualDirectories]}" FontWeight="SemiBold" FontSize="14"/>
+          <StackPanel Orientation="Horizontal" Spacing="6" DockPanel.Dock="Right">
+            <Button Content="{Binding Loc[Add]}" Command="{Binding AddVirtualDirectoryCommand}"/>
+            <Button Content="{Binding Loc[Edit]}" Command="{Binding EditVirtualDirectoryCommand}"
+                    CommandParameter="{Binding SelectedVirtualDirectory}"/>
+            <Button Content="{Binding Loc[Delete]}" Command="{Binding DeleteVirtualDirectoryCommand}"
+                    CommandParameter="{Binding SelectedVirtualDirectory}"/>
+          </StackPanel>
+        </DockPanel>
+        <DataGrid x:Name="VdirGrid" ItemsSource="{Binding VirtualDirectories}"
+                  SelectedItem="{Binding SelectedVirtualDirectory, Mode=TwoWay}"
+                  AutoGenerateColumns="False"
+                  GridLinesVisibility="Horizontal"
+                  HeadersVisibility="Column"
+                  IsReadOnly="True">
+          <DataGrid.Columns>
+            <DataGridTextColumn Header="{Binding Loc[VirtualPath]}" Binding="{Binding VirtualPath}" Width="1.2*"/>
+            <DataGridTextColumn Header="{Binding Loc[PhysicalPath]}" Binding="{Binding PhysicalPath}" Width="3*"/>
+            <DataGridTextColumn Header="{Binding Loc[Auth]}" Binding="{Binding AuthText}" Width="0.9*"/>
+            <DataGridCheckBoxColumn Header="{Binding Loc[Enabled]}" Binding="{Binding Enabled}" Width="0.6*"/>
+          </DataGrid.Columns>
+        </DataGrid>
+      </DockPanel>
+
+      <GridSplitter Grid.Row="1" Height="4" HorizontalAlignment="Stretch" Background="Transparent"/>
+
+      <DockPanel Grid.Row="2" Margin="0,4,0,0">
+        <TextBlock DockPanel.Dock="Top" Text="{Binding Loc[Logs]}" FontWeight="SemiBold" FontSize="13" Margin="0,0,0,4"/>
+        <ListBox ItemsSource="{Binding Logs}" FontSize="12">
+          <ListBox.ItemTemplate>
+            <DataTemplate>
+              <StackPanel Orientation="Horizontal" Spacing="8">
+                <TextBlock Text="{Binding Time}" Foreground="#888"/>
+                <TextBlock Text="{Binding SeverityText}" Foreground="#666"/>
+                <TextBlock Text="{Binding Message}" TextWrapping="Wrap"/>
+              </StackPanel>
+            </DataTemplate>
+          </ListBox.ItemTemplate>
+        </ListBox>
+      </DockPanel>
+
+    </Grid>
+
+  </DockPanel>
+</Window>
